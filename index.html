@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Império Espeto Bar — cardápio</title>
+<meta name="claude:search" content="Proposta de site de demonstração para um bar de samba e espetos de família. Traz o cardápio completo em abas com busca, a programação de música ao vivo, os diferenciais da casa e uma reserva de mesa que monta a mensagem de WhatsApp. Visual escuro de bar à noite, com a foto do letreiro da casa, brasa laranja e dourado, pensado para abrir pelo QR Code da mesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bar de samba de família, quente, acolhedor, sem frescura
+   IDEA: a lousa da casa ao lado da churrasqueira, numa noite de roda de samba
+   PICTURE: a foto real do letreiro Eu amo Império na parede de plantas
+   COLOUR and TYPE: carvão domina, brasa laranja de apoio, dourado do Império como destaque; Oswald como letreiro
+   LAYOUT: faixa de demo, topo fixo, capa, diferenciais, cardápio com busca e abas, agenda, a casa, reserva, contato */
+:root{color-scheme:dark;--bg:#16110e;--card:#211915;--card2:#2a201a;--line:#3a2c24;--ink:#f6ece4;--mute:#c2b2a3;--ember:#e8571e;--gold:#ffb627;--wa:#25d366}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.01em}
+h2{font-size:clamp(32px,5vw,44px)}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+a{color:inherit}html{scroll-padding-top:120px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:600 16px "Work Sans",sans-serif;text-decoration:none;cursor:pointer}
+.bw{background:var(--wa);color:#08311a}.bo{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lead{color:var(--mute);font-size:18px;max-width:36em;margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>.demo{background:var(--gold);color:#16110e;font-size:13px;font-weight:600;text-align:center;padding:8px 16px}</style>
+<div class="demo">Proposta de demonstração, não é o site oficial do bar. Criada por Daniel Peixinho de Oliveira.</div>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(22,17,14,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.brand{font:700 22px/1 Oswald,sans-serif;letter-spacing:.04em;text-decoration:none}.brand b{color:var(--gold)}
+.top nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-weight:600;font-size:15px}.top nav a{text-decoration:none;padding:8px 0;color:var(--mute)}.top nav a:hover{color:var(--ink)}
+@media(max-width:700px){.top{position:static}.tools{top:0!important}html{scroll-padding-top:12px}.top nav{gap:2px 14px;font-size:14px}}@media(max-width:380px){.top nav{gap:2px 10px;font-size:13px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio"><b>IMPÉRIO</b> ESPETO BAR</a>
+  <nav><a href="#cardapio">Cardápio</a><a href="#agenda">Música</a><a href="#casa">A casa</a><a href="#reserva">Reservas</a></nav>
+</div></header>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 70% 110%,#5a1d07 0%,#2a140b 42%,var(--bg) 72%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.kick{font:600 15px "Work Sans",sans-serif;color:var(--gold);letter-spacing:.06em}
+.hero h1{font-size:clamp(44px,7vw,72px);text-transform:uppercase;margin-top:10px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.art{margin:0;position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px var(--line)}
+.art img{display:block;width:100%;height:auto;aspect-ratio:1000/835;object-fit:cover}
+.art figcaption{position:absolute;left:14px;bottom:14px;background:rgba(22,17,14,.8);color:var(--ink);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.art{order:-1}}
+</style>
+<section class="hero band" id="inicio"><div class="wrap">
+  <div>
+    <div class="kick">Samba, espetos e família</div>
+    <h1>Um lugar para se sentir em casa</h1>
+    <p class="lead">Espetos e pratos feitos na hora, cerveja gelada e música ao vivo todos os dias. Traga a família e os amigos.</p>
+    <div class="cta"><a class="btn bw" href="#reserva">Reservar mesa</a><a class="btn bo" href="#cardapio">Ver o cardápio</a></div>
+  </div>
+  <figure class="art">
+    <img src="foto-imperio.jpg" alt="Letreiro iluminado Eu amo Império na parede de plantas do bar" width="1000" height="835">
+    <figcaption>Eu ❤ Império</figcaption>
+  </figure>
+</div></section>
+
+<style>
+.perks{background:var(--card);border-block:1px solid var(--line)}
+.perks .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.perk{display:flex;gap:12px;align-items:flex-start}
+.perk i{flex:none;width:42px;height:42px;border-radius:12px;background:var(--card2);display:grid;place-items:center}
+.perk i svg{width:24px;height:24px}
+.perk b{display:block;font-size:16px}.perk span{color:var(--mute);font-size:14px}
+@media(max-width:860px){.perks .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.perks .wrap{grid-template-columns:1fr}}
+</style>
+<section class="perks band" style="padding-block:22px"><div class="wrap">
+  <div class="perk"><i><svg viewBox="0 0 24 24" fill="none" stroke="#ffb627" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></i><div><b>Música ao vivo</b><span>Todos os dias, para todas as idades</span></div></div>
+  <div class="perk"><i><svg viewBox="0 0 24 24" fill="none" stroke="#ffb627" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></i><div><b>Quarta Prime</b><span>Noite de samba toda quarta</span></div></div>
+  <div class="perk"><i><svg viewBox="0 0 24 24" fill="none" stroke="#ffb627" stroke-width="2"><path d="M4 20l4-12 4 6 4-9 4 15z"/></svg></i><div><b>Espaço kids grátis</b><span>Brinquedos e monitoramento</span></div></div>
+  <div class="perk"><i><svg viewBox="0 0 24 24" fill="none" stroke="#ffb627" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></i><div><b>Estacionamento</b><span>Seguro, no local</span></div></div>
+</div></section>
+
+<style>
+.tools{position:sticky;top:61px;z-index:4;background:var(--bg);padding:12px 0 4px;margin-top:16px}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:0 16px}
+.search svg{flex:none;width:20px;height:20px}
+.search input{flex:1;min-height:46px;border:0;background:transparent;color:var(--ink);font:16px "Work Sans",sans-serif;outline:none}
+.search button{border:0;background:none;color:var(--mute);font-size:22px;cursor:pointer;min-width:32px;min-height:40px}
+.tabs{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 0 10px;scrollbar-width:none}
+.tabs button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Work Sans",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ember);border-color:var(--ember);color:#fff}
+.grp h3{font-size:22px;color:var(--gold);margin:26px 0 4px;letter-spacing:.04em}
+.grp .gn{color:var(--mute);font-size:14px;margin:0 0 6px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item b{font-weight:600}.item small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.star{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:rgba(255,182,39,.15);color:var(--gold);font-size:12px;font-weight:600;vertical-align:2px}
+.price{font-family:Oswald,sans-serif;font-size:20px;white-space:nowrap}
+.where{color:var(--ember);font-size:12px;font-weight:600;display:block}
+.empty{color:var(--mute);padding:28px 0}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+</style>
+<section class="band" id="cardapio"><div class="wrap">
+  <h2>Cardápio</h2>
+  <div class="tools">
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="#c2b2a3" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Buscar: picanha, caipirinha, pudim..." aria-label="Buscar no cardápio"><button id="qx" type="button" aria-label="Limpar busca" hidden>×</button></label>
+    <div class="tabs" role="tablist" id="tabs"></div>
+  </div>
+  <div id="menu"></div>
+  <p class="note">Itens e preços do cardápio atual da casa, organizados por categoria.</p>
+</div></section>
+
+<style>
+.ag{background:var(--card);border-block:1px solid var(--line)}
+.ag .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.stage{grid-column:1/-1;margin:0;position:relative;border-radius:24px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.stage img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;object-position:50% 40%}
+.stage figcaption{position:absolute;inset:auto 0 0 0;padding:60px 26px 22px;background:linear-gradient(transparent,rgba(14,10,8,.92) 60%)}
+.stage figcaption p{margin:6px 0 0;color:#e9dccf}
+@media(max-width:700px){.stage img{aspect-ratio:4/3}}
+.ev{border-radius:20px;padding:26px;background:var(--card2);border:1px solid var(--line)}
+.ev.hot{background:linear-gradient(140deg,#7a2a0c,#2a140b);border-color:#7a2a0c}
+.ev small{color:var(--gold);font-weight:600;letter-spacing:.04em}
+.ev h3{font-size:34px;margin:8px 0}
+.ev p{margin:0;color:var(--mute)}.ev.hot p{color:#f1d9c7}
+@media(max-width:700px){.ag .wrap{grid-template-columns:1fr}}
+</style>
+<section class="ag band" id="agenda"><div class="wrap">
+  <figure class="stage">
+    <img src="foto-palco.jpg" alt="Palco do bar com estrutura de treliça, caixas de som e luzes azuis" width="1000" height="682" loading="lazy">
+    <figcaption><h2>Música ao vivo, todo dia</h2><p>O palco da casa recebe cantores e repertórios para todas as idades.</p></figcaption>
+  </figure>
+  <div class="ev hot"><small>Toda quarta-feira</small><h3>Quarta Prime</h3><p>A noite de samba da semana no Império. Chegue cedo e garanta a sua mesa.</p></div>
+  <div class="ev"><small>Todos os dias</small><h3>Música ao vivo</h3><p>Todos os dias tem som no palco, do jeito que a família gosta.</p></div>
+</div></section>
+
+<style>
+.casa .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.c h3{font-size:22px;margin-bottom:6px}.c p{margin:0;color:var(--mute)}
+@media(max-width:600px){.casa .grid{grid-template-columns:1fr}}
+</style>
+<section class="casa band" id="casa"><div class="wrap">
+  <h2>Feito para a família</h2>
+  <p class="lead">Um bar acolhedor, pensado para receber famílias e amigos com conforto.</p>
+  <div class="grid">
+    <div class="c"><h3>Espaço kids gratuito</h3><p>Brinquedos, eletrônicos e monitoramento de segurança para as crianças se divertirem enquanto os adultos curtem.</p></div>
+    <div class="c"><h3>Estacionamento seguro</h3><p>Estacionamento no próprio local, para chegar e sair com tranquilidade.</p></div>
+    <div class="c"><h3>Feito na hora</h3><p>Espetos e pratos preparados na hora, direto da brasa para a mesa.</p></div>
+    <div class="c"><h3>Self-service no fim de semana</h3><p>Aos fins de semana e feriados: adulto R$&nbsp;44,90 e criança R$&nbsp;22,45.</p></div>
+  </div>
+</div></section>
+
+<style>
+.res{background:var(--card);border-block:1px solid var(--line)}
+.res .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px}
+form{display:grid;gap:14px}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.f input{font:16px "Work Sans",sans-serif;min-height:46px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.msg{display:none;background:#dcf8c6;color:#16110e;border-radius:14px 14px 14px 4px;padding:14px 16px;white-space:pre-wrap;margin:0}
+.msg.on{display:block}
+@media(max-width:760px){.res .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+</style>
+<section class="res band" id="reserva"><div class="wrap">
+  <div>
+    <h2>Reserve sua mesa</h2>
+    <p class="lead">Recomendamos reservar com antecedência, principalmente para a Quarta Prime e os fins de semana. Preencha e a reserva chega pronta no WhatsApp da casa.</p>
+  </div>
+  <form id="f">
+    <label class="f">Seu nome<input id="nome" required autocomplete="name" placeholder="Ex.: Carla"></label>
+    <div class="row">
+      <label class="f">Dia<input id="dia" placeholder="Ex.: quarta"></label>
+      <label class="f">Horário<input id="hora" placeholder="Ex.: 20h"></label>
+      <label class="f">Pessoas<input id="pes" type="number" min="1" value="4" inputmode="numeric"></label>
+    </div>
+    <label class="f">Observação<input id="obs" placeholder="Ex.: aniversário, cadeirinha de bebê"></label>
+    <button class="btn bw">Montar reserva</button>
+    <p class="msg" id="msg"></p>
+    <a class="btn bw" id="wa" href="#" hidden>Enviar no WhatsApp</a>
+  </form>
+</div></section>
+
+<style>
+.ct .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ct .c a.btn{margin-top:14px}
+.blank{display:inline-block;margin-top:8px;padding:4px 10px;border:1px dashed var(--line);border-radius:8px;color:var(--mute);font-size:14px}
+@media(max-width:820px){.ct .wrap{grid-template-columns:1fr}}
+</style>
+<section class="ct band"><div class="wrap">
+  <div class="c"><h3>Onde estamos</h3><p>Avenida Afonso de Sampaio e Sousa<br>São Paulo, SP</p><span class="blank">Número e bairro: a preencher</span><br><a class="btn bo" href="https://www.google.com/maps/search/?api=1&query=Imp%C3%A9rio+Espeto+Bar+Avenida+Afonso+de+Sampaio+e+Sousa+S%C3%A3o+Paulo">Abrir no Maps</a></div>
+  <div class="c"><h3>Horário</h3><p>Dias e horários de funcionamento da casa.</p><span class="blank">Horário: a preencher</span></div>
+  <div class="c"><h3>Fale com a gente</h3><p>WhatsApp (11) 94791-6860</p><a class="btn bw" href="https://wa.me/5511947916860">Chamar no WhatsApp</a><p style="margin-top:14px"><a href="https://www.instagram.com/imperioespetobar/">Instagram @imperioespetobar</a><br><a href="https://www.facebook.com/imperioespetobar/">Facebook</a></p></div>
+</div></section>
+
+<style>footer{background:#0e0a08;color:var(--mute);font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}</style>
+<footer class="band"><div class="wrap">
+  <span>© Império Espeto Bar · São Paulo</span>
+  <span>feito por daniel peixinho de oliveira · tristezanaoinfcontato@gmail.com</span>
+</div></footer>
+
+<script>
+{
+const D=1;
+const MENU=[
+ ['Espetos','espetos',[
+  ['Bovinos','',[['Bovino',13.9],['Medalhão bovino',14.9],['Picanha',19.9],['Kafta',13.9],['Kibe',13.9,'5 unidades']]],
+  ['Frango','',[['Frango',12.9],['Tulipa',13.9],['Medalhão de frango',14.9],['Coração',12.9],['Coxinha',14.9,'5 unidades']]],
+  ['Peixes e frutos do mar','',[['Camarão',16],['Tilápia',16.9]]],
+  ['Suínos','',[['Linguiça',12.9],['Linguiça apimentada',12.9,'Levemente picante'],['Panceta',12]]],
+  ['Queijos','',[['Coalho',12.9],['Mussarela defumada',12.9],['Bolinho de queijo',14.9,'5 unidades']]],
+  ['Especiais','',[['Misto',12.9],['Jacaré',20],['Baguete de pão de alho',11.9]]]
+ ]],
+ ['Porções','porcoes',[
+  ['Batatas','',[['Batata frita simples',43.9],['Batata frita Império',53.9,'Com bacon, cheddar e muçarela']]],
+  ['Da casa','',[['Carne seca acebolada com mandioca',61.9,'Preparada na manteiga de garrafa'],['Torresmo',29.9],['Frango a passarinho',44.9],['Frango a passarinho + batata simples',64.9],['Frango a passarinho + batata Império',70.9],['Calabresa + batata simples',47.9],['Calabresa + batata especial',53.9]]],
+  ['Salgados','',[['Dadinho de tapioca',36.9,'10 unidades, com geleia especial de pimenta'],['Maravilha de queijo',37.9,'10 unidades, com molho especial da casa'],['Pastéis',51.9,'10 unidades: 5 de queijo + 5 de carne, bacon com carne ou frango com catupiry'],['Coxinha',14.9,'5 unidades'],['Bolinho de queijo',14.9,'5 unidades']]]
+ ]],
+ ['Bebidas','bebidas',[
+  ['Chopp','',[['Chopp de vinho',16.9,'Caneca de 350 ml']]],
+  ['Cervejas 600 ml','',[['Heineken',24.9],['Amstel',23.9],['Balde de Amstel',72.9,'4 unidades',D]]],
+  ['Long neck','',[['Corona',17.9],['Heineken',17.9],['Heineken Zero',17.9],['Skol Beats',17.9],['Smirnoff Ice',17.9],['Smirnoff Ice Raspberry',17.9,'Framboesa'],['Xeque Mate',15.9],['Império Gold',15.9],['Balde Império Gold',95.9,'10 unidades',D]]],
+  ['Cervejas especiais','Baden Baden 600 ml',[['Witbier',27.9],['Golden',27.9],['IPA',27.9],['Peach',27.9]]],
+  ['Drinks','',[['Pecado do Império',51.9,'Ballena, Ciroc vermelha e morango',D],['Moscow Mule',36,'',D],['Piña Colada',41,'',D],['Sex on the Beach',45,'',D],['Lagoa Azul',41,'',D],['Jarra de espanhola',53.9],['Batida de Velho Barreiro',35.9],['Batida de vodka',36.9],['Drink Império',27.9,'Sem álcool'],['Soda italiana de morango',35.9,'Sem álcool']]],
+  ['Caipirinhas','Frutas: abacaxi, limão, laranja, maracujá, melancia, abacaxi com hortelã ou morango. Caju, frutas vermelhas e kiwi: + R$ 3,50.',[['Caipirinha de limão, caju e rapadura',34.9,'Com Velho Barreiro, saquê, vodka ou Jurupinga',D],['Caipirinha de vodka',34.9],['Caipirinha de vodka Smirnoff',37.9],['Caipirinha de gin',36.9],['Caipirinha de saquê',32.9],['Caipirinha de Velho Barreiro',32.9],['Caipirinha de Jurupinga',34.9],['MaracuJack Daniel\'s',50.9,'Maracujá com Jack Daniel\'s'],['Caipirinha sem álcool',31.9]]],
+  ['Doses e taças','',[['Licor 43',33.9,'Dose',D],['Ballena',33.9,'Dose',D],['Licor 43 Chocolate',45,'Dose'],['Jack Daniel\'s',51.9,'Tradicional, Fire, Honey ou Apple'],['Aperol Spritz',48,'Taça'],['Gin com Red Bull sabores',42.9,'Taça'],['Gin Império com suco',34.9,'Taça'],['Gin tônica',31.9,'Taça'],['Sangria',50.9,'Jarra de vinho'],['Red Label',37.9,'Dose'],['Amarula',27.9,'Dose'],['Tequila',26.9,'Dose'],['Vodka Smirnoff',25.9,'Dose'],['Campari',23.9,'Dose'],['Cariri com mel',23.9,'Dose'],['Seleta',13.9],['Groselha',9.9,'Dose']]],
+  ['Whisky','Combos acompanham 5 Red Bull e 5 gelos de coco.',[['Red Label',390,'Combo'],['Black Label',540,'Combo'],['Double Black',570,'Combo'],['Gold Label',680,'Combo'],['Buchanan\'s',540,'Combo'],['Jack Daniel\'s',540,'Combo'],['Jack Apple',540,'Combo'],['Jack Honey',540,'Combo'],['Jack Fire',540,'Combo'],['Blue Label',1700,'Garrafa',D],['Royal Salute',1700,'Garrafa']]],
+  ['Gin','',[['Tanqueray',470,'Combo'],['Bombay',450,'Combo com 5 Red Bull Tropical e bandeja de frutas'],['Beefeater',480,'Combo com 5 Red Bull Tropical e bandeja de frutas'],['Tanqueray Royale',520,'Combo com 5 Red Bull Tropical e bandeja de frutas'],['Tanqueray Bossa Nova',530,'Combo com 5 Red Bull e bandeja de frutas']]],
+  ['Vodka','',[['Smirnoff',200,'Somente a garrafa'],['Absolut tradicional ou sabor',420,'Combo com 5 Red Bull e 5 gelos de coco'],['Ciroc com jarra de suco e gelo de coco',510,'Combo'],['Ciroc com Red Bull',540,'Combo com 5 Red Bull'],['Grey Goose com jarra de suco e gelo de coco',510,'Combo'],['Grey Goose com Red Bull',540,'Combo com 5 Red Bull']]],
+  ['Garrafas','',[['Licor 43 Chocolate',420,'',D],['Licor 43',360],['Absolut',260],['Amarula',250],['Tequila',250],['Chandon',220,'Com prato de frutas'],['Vinho do Frade TT',42.9]]],
+  ['Red Bull','',[['Red Bull',22.9,'Tradicional, Melancia, Tropical, Morango e Pêssego ou Sugarfree']]],
+  ['Sucos naturais','Abacaxi, limão, laranja, maracujá, melancia, morango, abacaxi com hortelã ou laranja com acerola. Com leite integral: + R$ 2,00 no copo, + R$ 4,00 na jarra.',[['Suco natural (copo)',16.9],['Suco natural (jarra)',27.9],['Limonada suíça',18.9,'Copo']]],
+  ['Sem álcool','',[['Água mineral',8.9],['Água mineral com gás',8.9],['Água de coco',8.9],['Coca-Cola',10.9],['Coca-Cola Zero',10.9],['Guaraná Antarctica',10.9],['Guaraná Zero',10.9],['Fanta Laranja',10.9],['Fanta Uva',10.9],['Soda',10.9],['Tônica',10.9],['H2O Limão ou Limoneto',10.9],['Gelo de coco',12.9],['Prato de frutas',24.9]]]
+ ]],
+ ['Self-service','self-service',[
+  ['Self-service','Fins de semana e feriados.',[['Adulto',44.9],['Criança',22.45]]]
+ ]],
+ ['Guarnições','guarnicoes',[
+  ['Guarnições','',[['Arroz',8.9],['Feijão',8.9],['Vinagrete',6.9]]]
+ ]],
+ ['Sobremesas','sobremesas',[
+  ['Sobremesas','',[['Pudim Império',14],['Petit gâteau',22.9],['Torta holandesa',14],['Espeto de brigadeiro',14.9],['Mini churros',14.9,'5 unidades, sabor doce de leite']]]
+ ]],
+ ['Diversos','diversos',[
+  ['Diversos','',[['Ficha de brinquedos',8],['Bala Halls',5],['Bala Fini',15],['Pirulito',10],['Isqueiro',8],['Cigarro',30]]]
+ ]]
+];
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T=document.getElementById('tabs'),M=document.getElementById('menu'),Q=document.getElementById('q'),QX=document.getElementById('qx');
+let cur=0;
+try{const m=new URLSearchParams(location.search).get('menu');if(m){let k=m;try{k=decodeURIComponent(decodeURIComponent(m))}catch(e){}k=norm(k);const i=MENU.findIndex(t=>t[1]===k||norm(t[0])===k);if(i>=0)cur=i}}catch(e){}
+T.innerHTML=MENU.map((t,i)=>`<button role="tab" type="button" id="t${i}" aria-selected="${i===cur}">${t[0]}</button>`).join('');
+const row=(it,where)=>{const[n,p,d,s]=it;return `<div class="item"><div>${where?`<span class="where">${where}</span>`:''}<b>${n}</b>${s?'<span class="star">Destaque</span>':''}${d?`<small>${d}</small>`:''}</div><span class="price">${brl(p)}</span></div>`};
+function show(){
+ const raw=Q.value.trim(),q=norm(raw);QX.hidden=!q;
+ if(q){
+  const hits=[];MENU.forEach(([tab,,gs])=>gs.forEach(([g,,its])=>its.forEach(it=>{if(norm(it[0]+' '+(it[2]||'')+' '+g).includes(q))hits.push(row(it,tab+' · '+g))})));
+  M.innerHTML=hits.length?`<div class="grp">${hits.join('')}</div>`:`<p class="empty">Nada encontrado para "${esc(raw)}". Tente outra palavra.</p>`;
+  T.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected','false'));return;
+ }
+ T.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-selected',i===cur));
+ M.innerHTML=MENU[cur][2].map(([g,note,its])=>`<div class="grp"><h3>${g}</h3>${note?`<p class="gn">${note}</p>`:''}${its.map(it=>row(it)).join('')}</div>`).join('');
+}
+const pick=i=>{cur=i;Q.value='';show();document.getElementById('t'+i).scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});const off=innerWidth>700?61:0,h=document.querySelector('#cardapio h2').getBoundingClientRect().bottom;if(h<off)scrollTo({top:h+scrollY-off,behavior:'instant'})};
+T.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.id.slice(1))});
+T.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();const i=(cur+(e.key==='ArrowRight'?1:MENU.length-1))%MENU.length;pick(i);document.getElementById('t'+i).focus()});
+Q.addEventListener('input',show);QX.addEventListener('click',()=>{Q.value='';show();Q.focus()});
+show();
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();const v=id=>document.getElementById(id).value.trim();
+ if(!v('nome')){const n=document.getElementById('nome');n.value='';n.focus();n.reportValidity();return}
+ const txt=`Olá, Império! Aqui é ${v('nome')}.\nQuero reservar uma mesa:\nDia: ${v('dia')||'a combinar'}\nHorário: ${v('hora')||'a combinar'}\nPessoas: ${v('pes')||'a combinar'}`+(v('obs')?`\nObservação: ${v('obs')}`:'');
+ const m=document.getElementById('msg');m.textContent=txt;m.classList.add('on');
+ const w=document.getElementById('wa');w.href='https://wa.me/5511947916860?text='+encodeURIComponent(txt);w.hidden=false;
+});
+}
+</script>
+</body>
+</html>
